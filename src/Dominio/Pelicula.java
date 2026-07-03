@@ -44,6 +44,7 @@ public class Pelicula {
 		this.disponible = disponible;
 	}
 	
+    System.out.println("Hola mundo");
 	
 
 }
