@@ -7,6 +7,7 @@ public class Principal {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
+		System.out.print("Hola");
 		
 		//Coleccion de objetos
 		Pelicula pelicula = new Pelicula("La era de hielo", "Aventura", 450, true);
